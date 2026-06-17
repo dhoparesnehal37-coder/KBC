@@ -1,0 +1,13 @@
+st1={"rutz","nattu","jhon","devki"}
+st2={"ketki","swara","jhon","priya"}
+st1.add("jspm")
+#sstudents.remove("jspm")
+st1.discard("jspm")
+st1.pop()
+#st1.clear()
+print(st1.union(st2))
+print(st1.intersection(st2))
+print(st1.difference(st2))
+print(st2.difference(st1))
+st1.update({10,20})
+print(st1)
